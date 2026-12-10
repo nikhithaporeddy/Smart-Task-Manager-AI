@@ -1,0 +1,39 @@
+{
+    "Nikki": {
+        "password": "123456",
+        "tasks": [
+            {
+                "title": "eat",
+                "desc": "",
+                "date": "2/21/26",
+                "status": "Pending",
+                "priority": "\ud83c\udf3f Low",
+                "ai_message": "\ud83d\ude80 Time to tackle 'eat'! Let's go!"
+            },
+            {
+                "title": "running",
+                "desc": "",
+                "date": "2/21/26",
+                "status": "Pending",
+                "priority": "\ud83c\udf3f Low"
+            },
+            {
+                "title": "sleep",
+                "desc": "8+ hrs",
+                "date": "2/22/26",
+                "status": "Completed",
+                "priority": "\ud83d\udd25 High"
+            },
+            {
+                "title": "reading",
+                "desc": "",
+                "date": "2/26/26",
+                "status": "Completed"
+            }
+        ]
+    },
+    "Manasa": {
+        "password": "12345",
+        "tasks": []
+    }
+}
